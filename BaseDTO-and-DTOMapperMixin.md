@@ -33,7 +33,7 @@ class UserDTO extends BaseDTO<User> {
 
 ## **DTOMapperMixin**
 
-The DTOMapperMixin<I> is a Dart mixin that provides a mapping function for converting a DTO into its corresponding entity. In Clean Architecture, DTOs are often transformed into entities that belong to the domain layer, ensuring separation of concerns between the data and business logic.
+The [DTOMapperMixin<I>](https://github.com/Feelynx/flutter_clean_architecture/blob/main/lib/data/datasources/mapper/dto_mapper_mixin.dart) is a Dart mixin that provides a mapping function for converting a DTO into its corresponding entity. In Clean Architecture, DTOs are often transformed into entities that belong to the domain layer, ensuring separation of concerns between the data and business logic.
 
 * Type parameter <I>:
 The mixin uses a generic type <I> to specify the type of entity that the DTO will map to. This allows flexibility in the types of entities the DTO can be converted into.
