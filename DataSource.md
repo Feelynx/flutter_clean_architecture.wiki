@@ -55,9 +55,9 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
 
 In this implementation:
 
-	•	The AuthRemoteDataSourceImpl class uses an injected AuthApiClient to perform actual API calls.
-	•	It provides concrete implementations for all the methods defined in the AuthRemoteDataSource interface.
-	•	It acts as the layer that abstracts away the network communication details, ensuring the domain layer remains unaware of the underlying API structure.
+* The AuthRemoteDataSourceImpl class uses an injected AuthApiClient to perform actual API calls.
+* It provides concrete implementations for all the methods defined in the AuthRemoteDataSource interface.
+* It acts as the layer that abstracts away the network communication details, ensuring the domain layer remains unaware of the underlying API structure.
 
 ## **Summary**
 
