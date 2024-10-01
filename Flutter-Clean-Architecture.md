@@ -24,3 +24,7 @@ Contain the business logic of the application. Each use case encapsulates a spec
 
 ### **Presentation**
 Manages the user interface and application state. This layer handles UI elements, user interactions, and state management using tools like Bloc, Cubit, or other state management solutions. It interacts with use cases to trigger business logic and update the UI based on state changes.
+
+### **Here's a scheme to make it more clear**
+
+![Clean Arch Schema](https://github.com/user-attachments/assets/18b61752-a636-47b1-bac5-f25bd5d6ec01)
