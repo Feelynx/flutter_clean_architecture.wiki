@@ -2,4 +2,4 @@ Welcome to the flutter_clean_architecture wiki! Here you can find a summary of a
 
 [Flutter Clean Architecture Overview](https://github.com/Feelynx/flutter_clean_architecture/wiki/Flutter-Clean-Architecture)
 
-[DTOMapperMixin](https://github.com/Feelynx/flutter_clean_architecture/wiki/BaseDTO-and-DTOMapperMixin)
+[BaseDTO and DTOMapperMixin](https://github.com/Feelynx/flutter_clean_architecture/wiki/BaseDTO-and-DTOMapperMixin)
