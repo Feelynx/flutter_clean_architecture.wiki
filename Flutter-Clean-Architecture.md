@@ -7,7 +7,7 @@ This structure enhances maintainability, testability, and scalability of the cod
 ### **Entities**
 The core business models of the application. These represent the real-world concepts and structures that the system operates on. Entities contain the essential attributes and methods relevant to business logic but are free of external dependencies, making them reusable across different parts of the application.
 
-**DTO (Data Transfer Object)**
+### **DTO (Data Transfer Object)**
 Simple objects used to transfer data between layers, particularly from external sources like APIs or databases to internal entities and vice versa. DTOs often match the data structure of APIs but are not tied to the application's business logic.
 
 ### **Mappers**
