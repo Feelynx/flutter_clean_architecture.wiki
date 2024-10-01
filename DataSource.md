@@ -1,6 +1,6 @@
 ## **DataSource Interface**
 
-The DataSource interface defines the contract for accessing remote or local data sources. In the context of Clean Architecture, Data Sources act as the gateways through which the data layer interacts with external systems, such as REST APIs, databases, or local storage. The primary responsibility of a Data Source is to provide methods for fetching, sending, or updating data required by the application, which is then passed through the layers up to the domain.
+The [DataSource interface](https://github.com/Feelynx/flutter_clean_architecture/tree/main/lib/data/datasources/remote/auth) defines the contract for accessing remote or local data sources. In the context of Clean Architecture, Data Sources act as the gateways through which the data layer interacts with external systems, such as REST APIs, databases, or local storage. The primary responsibility of a Data Source is to provide methods for fetching, sending, or updating data required by the application, which is then passed through the layers up to the domain.
 
 ### **Key Responsibilities**
 
@@ -24,7 +24,7 @@ The above interface defines the required methods that an authentication data sou
 
 ## **DataSource Implementation**
 
-The DataSourceImpl class is a concrete implementation of the DataSource interface. It interacts with the actual data layer (e.g., via HTTP clients or database queries) to perform the actions defined in the interface. This class hides the details of how data is fetched or updated, making it easy to swap out implementations (e.g., switching from a REST API to a GraphQL API) without affecting the domain or presentation layers.
+The [DataSourceImpl](https://github.com/Feelynx/flutter_clean_architecture/tree/main/lib/data/datasources/remote/auth) class is a concrete implementation of the DataSource interface. It interacts with the actual data layer (e.g., via HTTP clients or database queries) to perform the actions defined in the interface. This class hides the details of how data is fetched or updated, making it easy to swap out implementations (e.g., switching from a REST API to a GraphQL API) without affecting the domain or presentation layers.
 
 ### **Example Implementation: AuthRemoteDataSourceImpl**
 
