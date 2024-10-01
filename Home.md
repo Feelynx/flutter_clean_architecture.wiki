@@ -1,24 +1,24 @@
-## **Welcome to the Clean Architecture Playground!**  🎯
+### **Welcome to the Clean Architecture Playground!**  🎯
 Prepare for the Ultimate Code Transformation with [Clean Architecture](https://github.com/Feelynx/flutter_clean_architecture/wiki/Flutter-Clean-Architecture)! 🚀 
 
 	“Good architecture is like a well-organized wardrobe. Everything has its place, no mismatched socks!”
 – A Wise Developer
 
 
-## **What’s Clean Architecture, Anyway?** 💡 
+### **What’s Clean Architecture, Anyway?** 💡 
 
 Imagine your codebase as a finely crafted spaceship. 🚀 Every part – from the engine (business logic) to the control panel (UI) – works in perfect harmony, keeping the galaxy of bugs far, far away. Clean Architecture is the guidebook that shows you how to build this invincible spacecraft!
 
 It’s a set of principles designed to keep your code modular, maintainable, and as sharp as a lightsaber! ⚔️
 
-## **Why You’ll Fall in Love with Clean Architecture** 💘
+### **Why You’ll Fall in Love with Clean Architecture** 💘
 
 * Separation of Concerns – You wouldn’t let your chef fly the plane, right? Clean Architecture keeps responsibilities crystal clear. ✈️🍳
 * Testability – Test like a boss! You’ll be able to write tests without needing a PhD in rocket science. 🚀
 * Scalability – Your project grows, but your stress won’t! With Clean Architecture, scaling feels like adding extra toppings to your pizza. 🍕 More awesome without the mess.
 * Maintainability – No more hunting for that one bug like Indiana Jones looking for treasure! 🏹 Keep your code pristine and bug-free (or as close as humanly possible).
 
-## **Why is This Repo Special?** 🔥 
+### **Why is This Repo Special?** 🔥 
 
 This repository takes you on an adventure into Clean Architecture with the power of Flutter. Whether you’re a code ninja 🥷 or just starting out, you’ll master the art of:
 
@@ -29,7 +29,7 @@ This repository takes you on an adventure into Clean Architecture with the power
 * Entities: The stars of your domain logic. 🌟
 * Presentation Layer: Where all the magic happens on screen! 🎩✨
 
-## **Learn Clean Architecture Without Losing Your Mind!** 🎓
+### **Learn Clean Architecture Without Losing Your Mind!** 🎓
 
 We’ve broken it down into digestible pieces so you won’t feel like you’re studying quantum mechanics. 🧑‍🔬 Here’s the plan:
 
@@ -39,11 +39,11 @@ We’ve broken it down into digestible pieces so you won’t feel like you’re 
 * Best Practices & Tips – We’ve packed this guide with all the juicy insights you need to avoid common pitfalls. 🍉
 
 
-## **Ready to Play?** 🎮 
+### **Ready to Play?** 🎮 
 
 Buckle up! The journey to Clean Architecture mastery starts now! It’s time to refactor, reorganize, and revel in the glory of beautifully structured code. 💻✨
 
-**Your Adventure Starts Here** 🧑‍🚀
+### **Your Adventure Starts Here** 🧑‍🚀
 
 👇 Dive in by exploring the sections below:
 
@@ -56,6 +56,6 @@ Buckle up! The journey to Clean Architecture mastery starts now! It’s time to 
 
 Remember, Clean Architecture is not just a structure. It’s a way of life. So grab your keyboard and let’s build something awesome together! 🔥
 
-## **Still Not Convinced?** 😎 
+### **Still Not Convinced?** 😎 
 
 Okay, here’s the deal: Clean Architecture may not make you fly, but it’ll definitely make your code SOAR! 🦅
